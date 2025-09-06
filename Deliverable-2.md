@@ -16,8 +16,8 @@
 
 
 ##
+<img width="2192" height="805" alt="deployment drawio (2)" src="https://github.com/user-attachments/assets/1d919fe2-d7ed-4cb5-979a-ea5a29bc4b0a" />
 
-<img width="2192" height="1000" alt="deployment drawio (1)" src="https://github.com/user-attachments/assets/08a09bab-2389-41d6-8682-c63aef589cf2" />
 
 ## 1.2 Component Diagram (UML)
 
