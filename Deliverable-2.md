@@ -1,3 +1,5 @@
+```mermaid
+
 flowchart LR
   subgraph Client["User Browser"]
     B[UI (HTML/CSS/JS)]
@@ -37,3 +39,5 @@ flowchart LR
 
   classDef node fill:#f6f8fa,stroke:#bbb,rx:6,ry:6;
   class B,BL,TPL,SVC,CFG,EXT,MDL,UPL,SQL,OA,LNK,MGN node;
+
+```
